@@ -1,3 +1,19 @@
+# Welcome to Netherworld Foul Division Blood Bowl League Player Pack
+
+Welcome to the NWLS (Netherworld Lost Souls) Foul Division Season 2 Player Pack. A tabletop Blood Bowl league started from the regular attendees of Netherworld’s monthly Foul Division events that started in February 2025.
+
+The aim of the Foul Division league is bring people together who enjoy playing Blood Bowl casually and make it fun for everyone. We aim to bring new people into the game and hobby by offering a relaxed game and rolling some dice. If you are new to the game or curious, our league coaches will more than happily have a chat and introduce you to this fantasy sports game.  
+
+***
+
+Foul Division Season 3 will commence early 2027 {date TBA}
+
+Register your participation and team for Season 3 on TourPlay before {date TBA} - https://tourplay.net/en/blood-bowl/netherworld-nwls-foul-division-season-3/news
+
+Stay up to date by joining our Discord - https://discord.gg/sxvhkWP4g
+
+***
+
 # TL;DR {**UPDATE DATES}
 More detailed descriptions of the following can be found in this Player Pack, but here is a quick summary:
 * Registration and Team Rosters will required and added into [Tourplay](https://tourplay.net/en/blood-bowl/netherworld-nwls-foul-division-season-3/news) before commencement of Season start (before 17:59pm the day before Foul Division March Event)
@@ -7,11 +23,7 @@ More detailed descriptions of the following can be found in this Player Pack, bu
 * Each pair of 2 rounds for the month will commence at the months corresponding Foul Division event
 * Looking for the Grand Final to be no later then October’s Foul Division event
 
-# Welcome to Netherworld Foul Division Blood Bowl League
-
-Welcome to the NWLS (Netherworld Lost Souls) Foul Division Season 2 Player Pack. A tabletop Blood Bowl league started from the regular attendees of Netherworld’s monthly Foul Division events that started in February 2025.
-
-The aim of the Foul Division league is bring people together who enjoy playing Blood Bowl casually and make it fun for everyone. We aim to bring new people into the game and hobby by offering a relaxed game and rolling some dice. If you are new to the game or curious, our league coaches will more than happily have a chat and introduce you to this fantasy sports game.  
+***
 
 ## Location
 Once a month, Netherworld hosts a “Foul Division” event at its Lost Souls karaoke bar. 
