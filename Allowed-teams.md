@@ -6,9 +6,9 @@ If you wish to use the random team selection generator, please follow the instru
 3. A result of 4, 5 or 6, look at Column B
 4. Roll a D16 for the table result based on the D6 result.
 
-| | **D6 (result of 1, 2, or 3)** | **D6 (result of 4, 5, or 6)** |
+| | ***D6 (result of 1, 2, or 3)*** | ***D6 (result of 4, 5, or 6)*** |
 | :--: | :--: | :--: |
-| **D16** | **Column A** | **Column B** |
+| * *D16* * | * *Column A* * | * *Column B* * |
 | 1 | Amazon | Lizardmen |
 | 2 | Black Orc | Necromantic Horror |
 | 3 | Bretonnian | Night Goblin |
