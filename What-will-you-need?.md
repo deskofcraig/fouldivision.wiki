@@ -11,7 +11,7 @@
 > * Statuses
 > * Ball token
 > * If your team has some special ability to keep track of, examples can be but not limited to:
-> * Eye Gouge
-> * Hypno-gaze
-> * Distracted
+> > * Eye Gouge
+> > * Hypno-gaze
+> > * Distracted
 * Access to the [Blood Bowl 3rd Season Edition (2025) rules](https://bloodbowlbase.ru/bb2025/)
