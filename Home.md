@@ -30,6 +30,15 @@ Foul Division operates with  commissioners: Craig, Ben (venue operator).
 ## Registration
 Team and participant registration is being handled be TourPlay.
 
+## Etiquette
+Please remember that Netherworld and Lost Souls has a Code of Conduct that we will be following in show of gratitude for use of the space.
+
+Additionally, please treat others with the respect you would wish to the given.
+
+[Netherworld FAQ](https://www.netherworldarcade.com/faq/)
+
+***
+
 Lastly, if you have any questions, please reach out and we can get back to you.
 
 
