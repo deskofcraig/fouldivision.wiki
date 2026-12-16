@@ -1,4 +1,4 @@
-# Key Information {**UPDATE DATES}
+# TL;DR {**UPDATE DATES}
 More detailed descriptions of the following can be found in this Player Pack, but here is a quick summary:
 * Registration and Team Rosters will required and added into [Tourplay](https://tourplay.net/en/blood-bowl/netherworld-nwls-foul-division-season-3/news) before commencement of Season start (before 17:59pm the day before Foul Division March Event)
 * First round will commence at Lost Souls as part of Foul Division March Event
