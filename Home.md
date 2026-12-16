@@ -37,8 +37,11 @@ Additionally, please treat others with the respect you would wish to the given.
 
 [Netherworld FAQ](https://www.netherworldarcade.com/faq/)
 
+## Acknowledgements
+Netherworld Lost Souls Foul Division Season 2 will (for the most part) be taking place within Meanjin and we would like to acknowledge the Traditional Custodians of the land, the Turrbal and Jagera peoples, and pay my respects to Elders past, present and emerging.
+
+Thanks to Ben, Nyx, and the rest of the hospitable team at Netherworld & Lost Souls for organising, setting up and giving coaches a venue for playing Blood Bowl.
+
 ***
 
 Lastly, if you have any questions, please reach out and we can get back to you.
-
-
