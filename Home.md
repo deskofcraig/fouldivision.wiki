@@ -7,7 +7,7 @@ More detailed descriptions of the following can be found in this Player Pack, bu
 * Each pair of 2 rounds for the month will commence at the months corresponding Foul Division event
 * Looking for the Grand Final to be no later then October’s Foul Division event
 
-#Welcome to Netherworld Foul Division Blood Bowl League
+# Welcome to Netherworld Foul Division Blood Bowl League
 
 Welcome to the NWLS (Netherworld Lost Souls) Foul Division Season 2 Player Pack. A tabletop Blood Bowl league started from the regular attendees of Netherworld’s monthly Foul Division events that started in February 2025.
 
